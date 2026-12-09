@@ -11,8 +11,6 @@ notes:
     calabrese: il somaro abituato a mangiare al fico ci
     tornerà per tutta la vita. Un modo per dire che certi vizi
     (e certe abitudini) non si perdono mai.
-  pignari: >
-    Luogo dove ci sono alberi di pino.
   
 lyrics:
   - section: "Strofa 1"
@@ -20,7 +18,7 @@ lyrics:
       - orig: "Chi 'nda sai 'e Ginuzzu \"Facc'e Sbertu\""
         it: "Che ne sai di Ginuzzo \"Facc'e Sbertu\""
       - orig: "Vavùsu ca si crida u padreternu"
-        it: "Un gran fanfarone che si crede il Padre Eterno"
+        it: "Il vanitoso che si crede il Padre Eterno"
       - orig: "Si àpara 'a vucca nescia sulu vantu"
         it: "Se apre bocca, ne esce solo vanto"
       - orig: "Si guardi arretu vidi sulu 'u 'mpernu"
@@ -28,7 +26,7 @@ lyrics:
       - orig: "A vidi Teresina \"'e ru postala\"?"
         it: "La vedi Teresina \"del pullman\"?"
       - orig: "A vita 'on nci dèzza mai 'na fhesta"
-        it: "La vita non le ha mai dato una festa"
+        it: "La vita non le ha mai donato una festa"
       - orig: "Mancu pi 'a vigilia 'e Natala"
         it: "Neanche per la vigilia di Natale"
       - orig: "A 'mbìdia è u sulu sfocu ca nci resta"
@@ -42,9 +40,9 @@ lyrics:
       - orig: "E i ggènti fhannu vècchi a giudicara"
         it: "E la gente invecchia giudicando"
       - orig: "E impàstanu jestima e jettatura"
-        it: "E mischiano maledizioni e malocchio"
+        it: "E mischiano maledizione e malocchio"
       - orig: "E arricchjianu a ra vucca e no a ru cora"
-        it: "E ascoltano la bocca e non il cuore"
+        it: "E danno retta alla bocca e non al cuore"
   - section: "Strofa 2"
     lines:
       - orig: "On viju cchjù a Nicola \"ammacca-risa\""
@@ -62,22 +60,22 @@ lyrics:
       - orig: "E i mani e chiddru ncoddru va 'nzonnandu"
         it: "E sogna le mani di lui addosso"
       - orig: "Cu mammasa aru cantu intru a chiesa"
-        it: "Con sua madre, accanto a lei nella chiesa"
+        it: "Con sua madre accanto a lei nella chiesa"
   - section: "Ritornello"
   - section: "Strofa 3"
     lines:
       - orig: "Cu sapa chi passau ''Ntòni \"'u ciangiùni\"?"
-        it: "Chissà cosa passò 'Ntoni \"il piagnone\""
+        it: "Chissà cosa visse Antonio \"il piagnone\""
       - orig: "Cù decia frati e a mamma sempa fhora"
         it: "Con dieci fratelli e la madre sempre fuori [casa]"
       - orig: "Crisciru a mali 'e panza e a muzzicuna"
-        it: "Crebbero con il mal di pancia e da mangiare qualche morso"
+        it: "Crebbero a mal di pancia e a morso [rimediati]"
       - orig: "E i sordi l'arrubbava pe' mangiara"
         it: "E i soldi li rubava per mangiare"
       - orig: "U vì duv'è Colinu \"ietta-u-vandu\""
-        it: "Vedi dove sta Colino \"Spargi-voce\""
+        it: "Vedi dov'è Nicolino \"Spargi-voce\""
       - orig: "'e quandu lu pistaru a ri pignari"
-        it: "Da quando lo pestarono a i [[Pignari|pignari]]"
+        it: "Da quando lo picchiarono ai Pignari [sotto i pini del belvedere]"
       - orig: "Jestimi contru tutti va strillandu"
         it: "Va gridando bestemmie contro tutti"
       - orig: "A raggia u cacciau pacciu e u fha campari"
@@ -87,9 +85,9 @@ lyrics:
       - orig: "U mundu s'ha votatu sutta e subbra"
         it: "Il mondo si è capovolto sottosopra"
       - orig: "Si voi u t'adduni nesci scimunìtu"
-        it: "Se vuoi accorgertene, impazzisci"
+        it: "Se vuoi cercare di capire qualcosa, impazzisci"
       - orig: "E allora jamu e sausizze e crapa"
-        it: "E allora andiamo a mangiare salsicce e capra"
+        it: "E allora diamoci alle salsicce e alla [carne di] capra"
       - orig: "Inchìmuni 'e vinu a ru cannitu"
         it: "Riempiamoci di vino nel canneto"
   - section: "Ritornello"
@@ -102,7 +100,7 @@ lyrics:
       - orig: "Cca simu tutti quanti frati e suòru"
         it: "Qui siamo tutti quanti fratelli e sorelle"
       - orig: "Cu l'occhi ncoddru e 'u jiritu a 'ncurpara"
-        it: "Con gli occhi addosso agli altri e il dito pronto ad accusare"
+        it: "Con gli occhi [degli altri] addosso e il dito [pronto] ad accusare"
       - orig: "Ca a [[mamma de li vizzi|mamma-vizzi]] è sempa prena"
         it: "Perché la madre dei vizi è sempre incinta"
 ---
