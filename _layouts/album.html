@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    {% if site.ga4 != null %}
+    {% include ga4.html %}
+    {% endif %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ page.title | escape }} — Album | {{ site.name }}</title>
+    <meta name="description" content="Tracklist e testi dell'album «{{ page.title | escape }}» — {{ site.name }}.">
+    <link rel="shortcut icon" href="{{ '/' | append: site.favicon.path | relative_url }}" type="image/{{ site.favicon.type }}">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/lyrics.css' | relative_url }}">
+</head>
+
+<body class="lyrics-page">
+    <div class="container lyrics-container">
+        <a class="back-link" href="{{ '/' | relative_url }}">&larr; Torna alla home</a>
+
+        {% if page.is_upcoming %}
+        <p class="lyrics-demo-badge">In arrivo — l'album non è ancora uscito.</p>
+        {% endif %}
+
+        <header class="lyrics-header">
+            {% if page.cover %}<img class="lyrics-cover" src="{{ page.cover }}" alt="Copertina di {{ page.title | escape }}">{% endif %}
+            <div class="lyrics-header-info">
+                <h1 class="lyrics-title">{{ page.title | escape }}</h1>
+                <div class="lyrics-meta">
+                    {% if page.subtitle %}<span class="lyrics-subtitle">{{ page.subtitle | escape }}</span>{% endif %}
+                </div>
+                {% if page.listen_url %}
+                <a class="lyrics-platforms-btn" href="{{ page.listen_url }}" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+                    Ascolta su piattaforme streaming
+                </a>
+                {% endif %}
+            </div>
+        </header>
+
+        {% if content and content != "" %}
+        <div class="lyrics-song-intro">
+            {{ content }}
+        </div>
+        {% endif %}
+
+        <div class="lyrics-index-list">
+            {% for track in page.tracks %}
+            <div class="music-card">
+                {% if track.cover %}
+                <img class="music-card-thumb" src="{{ track.cover }}" alt="{{ track.title | escape }}">
+                {% else %}
+                <div class="music-card-thumb music-card-thumb--icon">{{ forloop.index }}</div>
+                {% endif %}
+
+                <div class="music-card-info">
+                    <span class="music-card-title">{{ track.title }}</span>
+                    {% if track.subtitle %}<span class="music-card-subtitle">{{ track.subtitle }}</span>{% endif %}
+                </div>
+
+                {% assign track_url = track.url | default: page.listen_url %}
+                {% if track_url %}
+                <a href="{{ track_url }}" target="_blank"><span class="music-card-btn">Va senti</span></a>
+                {% endif %}
+
+                {% if track.lyrics %}
+                {% assign lp = site.songs | where: "slug", track.lyrics | first %}
+                {% if lp %}
+                <a href="{{ lp.url | relative_url }}"><span class="music-card-btn" style="background-color: #7155fa;">Testo</span></a>
+                {% endif %}
+                {% endif %}
+            </div>
+            {% endfor %}
+
+            {% if page.tracks.size == 0 %}
+            <p class="text-center text-grey">Tracklist in arrivo.</p>
+            {% endif %}
+        </div>
+    </div>
+</body>
+
+</html>

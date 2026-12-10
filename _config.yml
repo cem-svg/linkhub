@@ -32,6 +32,9 @@ collections:
   songs:
     output: true
     permalink: /testi/:name/
+  albums:
+    output: true
+    permalink: /album/:name/
 
 # Defaults
 defaults:
@@ -46,6 +49,12 @@ defaults:
       type: "songs"
     values:
       layout: "song"
+  -
+    scope:
+      path: ""
+      type: "albums"
+    values:
+      layout: "album"
 
 # Exclude
 exclude: [README.md, Gemfile.lock, .jekyll-cache/, .github/, CHANGELOG.md, Gemfile, LICENSE.txt, funding.yml, linkhub-jekyll-theme.gemspec, scripts/, LYRICS-GUIDE.md]

@@ -27,6 +27,12 @@
             <a href="{{ lp.url | relative_url }}"><span class="music-card-btn" style="background-color: #7155fa;">Testo</span></a>
         {% endif %}
         {% endif %}
+        {% if f.album %}
+        {% assign ap = site.albums | where: "slug", f.album | first %}
+        {% if ap %}
+            <a href="{{ ap.url | relative_url }}"><span class="music-card-btn" style="background-color: #7155fa;">Testi dell'album</span></a>
+        {% endif %}
+        {% endif %}
       </div>
 
     
@@ -72,6 +78,12 @@
         {% assign lp = site.songs | where: "slug", item.lyrics | first %}
         {% if lp %}
             <a href="{{ lp.url | relative_url }}"><span class="music-card-btn" style="background-color: #7155fa;">Testo</span></a>
+        {% endif %}
+        {% endif %}
+        {% if item.album %}
+        {% assign ap = site.albums | where: "slug", item.album | first %}
+        {% if ap %}
+            <a href="{{ ap.url | relative_url }}"><span class="music-card-btn" style="background-color: #7155fa;">Testi dell'album</span></a>
         {% endif %}
         {% endif %}
         {% endif %}

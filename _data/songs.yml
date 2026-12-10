@@ -6,14 +6,14 @@ featured:
   lyrics: chiddru-chi-mi-fha-nzonnara
   
 buttons:
-  # - category: "In arrivo. Chiamalu ca vene!"
-  #   items:
-  #     - title: "Chiddru chi mi fha 'nzonnara"
-  #       subtitle: "Nesce u 20 Novembre 2026"
-  #       image: https://distrokid.imgix.net/http%3A%2F%2Fgather.fandalism.com%2F6601363--15F89467-D656-4049-8A93F7B0557D1C07--0--2906603--coverwt.png?fm=jpg&q=75&w=800&s=d02b46dee578125f47b8f508e8ad64ba
-  #       url: https://distrokid.com/hyperfollow/cinghialielettricimultifase/chiddru-chi-mi-fha-nzonnara
-  #       pre: true
-  #       lyrics: chiddru
+  - category: "In arrivo. Chiamalu ca vene!"
+    items:
+      - title: "A mamma de li vizzi è sempa prena"
+        subtitle: "Nesce u 18 Dicembre 2026"
+        image: https://distrokid.imgix.net/http%3A%2F%2Fgather.fandalism.com%2F6601363--EC43B3C5-EE54-4EAA-AB8E61E0D8CDD9A5--0--2456249--coverwt.png?fm=jpg&q=75&w=800&s=430a02ec4e1ee0b4f66fb54a7c91ee0e
+        url: https://distrokid.com/hyperfollow/cinghialielettricimultifase/a-mamma-de-li-vizzi--sempa-prena
+        pre: true
+        album: a-mamma-de-li-vizzi-e-sempa-prena
 
   - category: "Albums"
     items:  
@@ -21,6 +21,7 @@ buttons:
         subtitle: "Cinghiali Elettrici Multifase"
         image: https://distrokid.imgix.net/http%3A%2F%2Fgather.fandalism.com%2F6601363--30A9DEDB-B70B-4CFB-9D70F17DAD974C40--0--1671857--cover.png?fm=jpg&q=75&w=800&s=dca1bd255404e446cb3d16c287a4bcea
         url: https://distrokid.com/hyperfollow/cinghialielettricimultifase/ridimu-pe-no-ciangira
+        # album: ridimu-pe-no-ciangira
         # cd: "https://wall.cdclick-europe.com/projects/Cinghiali-Elettrici-Multifase-Ridimu-pe-no-ciangira"
   
       
