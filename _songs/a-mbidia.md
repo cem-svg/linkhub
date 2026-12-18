@@ -4,6 +4,9 @@ title: "A 'mbidia"
 slug: a-mbidia
 subtitle: "Singolo"
 language: "Calabrese"
+player:
+  type: youtube-audio   # solo audio, senza video (usa "youtube" per il piccolo video)
+  id: sjUeEagsERIyX3xI
 
 notes:
   guaddrara: >
