@@ -4,9 +4,10 @@ title: "A 'mbidia"
 slug: a-mbidia
 subtitle: "Singolo"
 language: "Calabrese"
-player:
-  type: youtube-audio   # solo audio, senza video (usa "youtube" per il piccolo video)
-  id: sjUeEagsERIyX3xI
+listen_url: https://distrokid.com/hyperfollow/cinghialielettricimultifase/a-mamma-de-li-vizzi--sempa-prena
+#player:
+#  type: youtube-audio   # solo audio, senza video (usa "youtube" per il piccolo video)
+#  id: sjUeEagsERIyX3xI
 
 notes:
   guaddrara: >
