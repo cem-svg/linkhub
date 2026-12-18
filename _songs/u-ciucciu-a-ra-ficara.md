@@ -4,6 +4,7 @@ title: "U ciucciu a ra ficara"
 slug: u-ciucciu-a-ra-ficara
 subtitle: "Singolo"
 language: "Calabrese"
+listen_url: https://distrokid.com/hyperfollow/cinghialielettricimultifase/a-mamma-de-li-vizzi--sempa-prena
 
 notes:
   ciucciu: >
